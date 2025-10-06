@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Quiz Interactif de Culture Générale</title>
+        <link rel="stylesheet" href="styles.css">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+    <body>
+        <div class="container">
+            <!-- Quiz Header -->
+            <header class="quiz-header">
+                <h1><i class="fas fa-globe"></i> Quiz de Culture Générale</h1>
+                <p>Testez vos connaissances sur plusieurs sujets !</p>
+            </header>
+
+            <!-- Quiz Container -->
+            <div class="quiz-container" id="quizContainer">
+                <!-- Start Screen -->
+                <div class="start-screen" id="startScreen">
+                    <div class="start-content">
+                        <i class="fas fa-play-circle start-icon"></i>
+                        <h2>Prêt pour le Défi Ultime de Connaissances ?</h2>
+                        <p>Répondez à 20 questions sur les célébrités, la
+                            culture, le sport, l'histoire, les voitures et la
+                            géographie !</p>
+                        <div class="quiz-info">
+                            <div class="info-item">
+                                <i class="fas fa-question-circle"></i>
+                                <span>20 Questions</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Pas de Limite de Temps</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-trophy"></i>
+                                <span>Sujets Multiples</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-tags"></i>
+                                <span>7 Catégories</span>
+                            </div>
+                        </div>
+                        <button class="start-btn" id="startBtn">
+                            <i class="fas fa-play"></i>
+                            Commencer le Quiz
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quiz Screen -->
+                <div class="quiz-screen" id="quizScreen">
+                    <!-- Progress Bar -->
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="progress-text">
+                            <span id="currentQuestion">1</span> / <span
+                                id="totalQuestions">20</span>
+                        </div>
+                    </div>
+
+                    <!-- Question Container -->
+                    <div class="question-container">
+                        <div class="question-number">
+                            Question <span id="questionNumber">1</span>
+                        </div>
+                        <h2 class="question-text" id="questionText">
+                            Chargement de la question...
+                        </h2>
+                    </div>
+
+                    <!-- Answers Container -->
+                    <div class="answers-container" id="answersContainer">
+                        <!-- Answer options will be dynamically generated -->
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="quiz-navigation">
+                        <button class="next-btn" id="nextBtn" disabled>
+                            Question Suivante
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Score Display -->
+                    <div class="current-score">
+                        Score : <span id="currentScore">0</span>
+                    </div>
+                </div>
+
+                <!-- Results Screen -->
+                <div class="results-screen" id="resultsScreen">
+                    <div class="results-content">
+                        <div class="score-circle">
+                            <div class="score-inner">
+                                <span class="final-score"
+                                    id="finalScore">0</span>
+                                <span class="score-total">/ <span
+                                        id="resultsTotalQuestions">20</span></span>
+                            </div>
+                        </div>
+
+                        <h2 class="results-title" id="resultsTitle">Excellent
+                            Travail !</h2>
+                        <p class="results-message" id="resultsMessage">
+                            Vous avez terminé le quiz !
+                        </p>
+
+                        <div class="results-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <span class="stat-number"
+                                        id="correctAnswers">0</span>
+                                    <span class="stat-label">Correctes</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-times-circle"></i>
+                                <div>
+                                    <span class="stat-number"
+                                        id="wrongAnswers">0</span>
+                                    <span class="stat-label">Fausses</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-percentage"></i>
+                                <div>
+                                    <span class="stat-number"
+                                        id="percentage">0%</span>
+                                    <span class="stat-label">Score</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="results-actions">
+                            <button class="restart-btn" id="restartBtn">
+                                <i class="fas fa-redo"></i>
+                                Recommencer
+                            </button>
+                            <button class="share-btn" id="shareBtn">
+                                <i class="fas fa-share"></i>
+                                Partager le Score
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="quiz-footer">
+                <p>&copy; 2025 Quiz de Culture Générale. Défiez votre esprit sur
+                    plusieurs sujets !</p>
+            </footer>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
